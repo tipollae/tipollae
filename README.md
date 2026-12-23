@@ -1,7 +1,6 @@
 ## Hey, I'm Tim
 
-I'm a Computer Science student from New Zealand who enjoys building real time multiplayer web applications and interactive tools.
-I enjoy experimenting with ambitious ideas, learning through building, and figuring out how large scale real time systems work behind the scenes.
+I'm lowk kinda a bum, but like a chill one
 
 ### Current interests
 - Multiplayer systems with Socket.IO
@@ -16,18 +15,5 @@ I enjoy experimenting with ambitious ideas, learning through building, and figur
 ### Tech stack
 JavaScript • Node.js • Express • Socket.IO • MongoDB • HTML/CSS • Phaser • Pyodide
 
-### My journey
-One of my earlier projects, Yuzzwatch, was a real time watch together platform built with Node.js, Socket.IO, MongoDB, and the YouTube API. While the project worked, it exposed weaknesses in my understanding of software architecture, security, and scalability.
+I like making stuff, I make random stuff. I think that's cool, and so should you.
 
-Rather than viewing those problems as failures, I treated them as opportunities to improve.
-
-Since then, every project I've worked on has been an attempt to solve a weakness I discovered in a previous one:
-- Improving authentication and session handling.
-- Designing cleaner backend architectures.
-- Building more maintainable database structures.
-- Thinking about scalability before adding features.
-- Writing code that is easier to extend and refactor.
-- Understanding how real world systems handle large numbers of users.
-
-I don't aim to write perfect software on the first attempt.
-Instead, I focus on identifying weaknesses, understanding why they exist, and applying those lessons onto the next thing that I work on.
