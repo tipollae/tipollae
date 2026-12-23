@@ -1,6 +1,6 @@
 ## Hey, I'm Tim
 
-I'm lowk kinda a bum, but like a chill one
+I'm a bum, but like a chill one
 
 ### Current interests
 - Multiplayer systems with Socket.IO
