@@ -15,5 +15,5 @@ I'm a bum, but like a chill one
 ### Tech stack
 JavaScript • Node.js • Express • Socket.IO • MongoDB • HTML/CSS • Phaser • Pyodide
 
-I like making stuff. I think that's cool, and so should you.
+blah blah I like making stuff. I think that's cool, and so should you.
 
